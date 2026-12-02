@@ -1,0 +1,268 @@
+{
+ "hero": {
+  "kicker": "TEDxMSAUniversity · MSA University, 6th of October City",
+  "title": "Ideas worth",
+  "accent": "spreading.",
+  "sub": "TEDxMSAUniversity is the independently organized TEDx community of MSA University — a stage for bold ideas, honest stories and the people behind them.",
+  "cta1": "Our events",
+  "cta2": "Meet the team",
+  "image": ""
+ },
+ "finale": {
+  "on": false,
+  "name": "Yousef Al 3ashry",
+  "tag": "The final closing of the event",
+  "sub": "Live on stage · 19.11.2026 · MSA University",
+  "image": "",
+  "acts": [],
+  "bg": "#000000",
+  "bgImage": ""
+ },
+ "fx": {
+  "on": true
+ },
+ "maint": {
+  "on": false
+ },
+ "stats": [
+  {
+   "num": "2017",
+   "label": "Year of our first event"
+  },
+  {
+   "num": "10",
+   "label": "Speakers on our first stage"
+  },
+  {
+   "num": "2025",
+   "label": "Latest edition: VERDIA"
+  },
+  {
+   "num": "",
+   "label": ""
+  }
+ ],
+ "about": {
+  "eyebrow": "About us",
+  "heading": "What is TEDxMSAUniversity?",
+  "body1": "TEDxMSAUniversity is the student-led TEDx community of October University for Modern Sciences and Arts (MSA University) in 6th of October City, Egypt. We bring together speakers from different fields to share ideas, propose solutions and tell stories our community can relate to.",
+  "body2": "Since our first event in 2017, we have worked to build a community of bright minds — students, faculty and guests — who believe an idea shared well can change how we see ourselves, our community and the world.",
+  "image": "",
+  "cards": [
+   {
+    "title": "What is TED?",
+    "text": "TED is a non-profit organization devoted to spreading ideas, usually through short, powerful talks. It started in 1984 as a conference on Technology, Entertainment and Design and today covers almost every topic."
+   },
+   {
+    "title": "What is TEDx?",
+    "text": "TEDx events are independently organized by local communities, under license from TED, to bring the TED experience to people who might never attend a TED conference. The “x” stands for independently organized event."
+   },
+   {
+    "title": "Our mission",
+    "text": "To spread knowledge and new ideas through a series of TEDxMSAUniversity events, where speakers from many disciplines introduce ideas and solutions our community can relate to, and together build a community of bright minds."
+   },
+   {
+    "title": "Our vision",
+    "text": "To shine a light on ideas worth hearing and share them widely, inspiring people to better themselves, their community, their country and, ultimately, the world."
+   },
+   {
+    "title": "",
+    "text": ""
+   }
+  ]
+ },
+ "next": {
+  "label": "Next event",
+  "theme": "To be announced",
+  "date": "Date coming soon",
+  "venue": "MSA University · 6th of October Campus",
+  "cta": "Follow for updates",
+  "link": "https://www.instagram.com/tedxmsauniversity_/"
+ },
+ "announceHead": {
+  "eyebrow": "Stay in the loop",
+  "title": "Announcements",
+  "lead": "The latest news about our upcoming events, speakers and ways to get involved."
+ },
+ "announcements": [],
+ "regHead": {
+  "eyebrow": "Join us",
+  "title": "Registration",
+  "lead": "Reserve your seat, volunteer, or apply to be part of TEDxMSAUniversity."
+ },
+ "registrations": [],
+ "rulesHead": {
+  "eyebrow": "Before you come",
+  "title": "Event rules & terms",
+  "lead": "By registering for and attending TEDxMSAUniversity, you agree to follow the rules below. Please read them before you arrive."
+ },
+ "rules": [
+  {
+   "tag": "Gate 1",
+   "title": "MSA students & graduates",
+   "text": "Gate 1 is the entrance for MSA University students and graduates."
+  },
+  {
+   "tag": "Gate 3",
+   "title": "Outcomers",
+   "text": "Gate 3 is the entrance for outcomers (guests from outside MSA University)."
+  },
+  {
+   "tag": "Required",
+   "title": "Bring your IDs and your QR code",
+   "text": "Outcomers must have their National ID and their University ID with them, beside their QR code. If any one of these is missing, you will not be allowed to attend the event."
+  },
+  {
+   "tag": "Gate 3",
+   "title": "One single line only",
+   "text": "Outcomers must stand in one single line at Gate 3. No double or triple lines and no crowding. If there is chaos at Gate 3, the gate will be closed."
+  },
+  {
+   "tag": "During talks",
+   "title": "Everyone stays seated",
+   "text": "While the talks are on stage, everyone must be seated."
+  }
+ ],
+ "speakersHead": {
+  "eyebrow": "On our stage",
+  "title": "Speakers",
+  "lead": "The voices behind our talks, from our latest edition and the ones before it."
+ },
+ "speakers": [],
+ "sponsorsHead": {
+  "eyebrow": "Our partners",
+  "title": "Sponsors & partners",
+  "lead": "TEDxMSAUniversity is made possible by the organizations that believe in ideas worth spreading."
+ },
+ "whatifHead": {
+  "eyebrow": "19 November 2026 · MSA University",
+  "title": "WHAT IF?",
+  "lead": "Stop fearing the question mark. Start chasing the exclamation point. Meet the voices on our stage and the partners who make it happen."
+ },
+ "eventsHead": {
+  "eyebrow": "Our story",
+  "title": "Past events",
+  "lead": "Every edition is built around a theme and a stage full of ideas. Here is where we have been."
+ },
+ "events": [
+  {
+   "year": "2025",
+   "theme": "VERDIA",
+   "date": "",
+   "venue": "MSA University",
+   "desc": "A celebration of growth and transformation. VERDIA brought together ideas and experiences about personal growth, evolving perspectives and the journey toward positive change.",
+   "image": "",
+   "link": "https://msa.edu.eg/msauniversity/tedxmsauniversity-2025-verdia-a-celebration-of-growth-transformation/"
+  },
+  {
+   "year": "2017",
+   "theme": "Transcendence",
+   "date": "February 18, 2017",
+   "venue": "MSA University, 6th of October City",
+   "desc": "Our first stage. Ten speakers from different fields explored what it means to exceed limits and think outside the box.",
+   "image": "",
+   "link": "https://www.ted.com/tedx/events/19637"
+  },
+  {
+   "year": "",
+   "theme": "",
+   "date": "",
+   "venue": "",
+   "desc": "",
+   "image": "",
+   "link": ""
+  },
+  {
+   "year": "",
+   "theme": "",
+   "date": "",
+   "venue": "",
+   "desc": "",
+   "image": "",
+   "link": ""
+  }
+ ],
+ "galleryHead": {
+  "eyebrow": "Moments",
+  "title": "Gallery",
+  "lead": "Photos from our stages, our audience and our team."
+ },
+ "gallery": [
+  {
+   "src": "https://msa.edu.eg/msauniversity/wp-content/uploads/2024/09/student-activity-4.jpg",
+   "caption": ""
+  },
+  {
+   "src": "https://msa.edu.eg/msauniversity/wp-content/uploads/2024/09/student-activity5-1.jpg",
+   "caption": ""
+  },
+  {
+   "src": "https://msa.edu.eg/msauniversity/wp-content/uploads/2024/09/student-activity2-1.jpg",
+   "caption": ""
+  },
+  {
+   "src": "https://msa.edu.eg/msauniversity/wp-content/uploads/2024/09/student-activity3-1.jpg",
+   "caption": ""
+  },
+  {
+   "src": "https://msa.edu.eg/msauniversity/wp-content/uploads/2024/09/student-activity-1.jpg",
+   "caption": ""
+  },
+  {
+   "src": "",
+   "caption": ""
+  },
+  {
+   "src": "",
+   "caption": ""
+  },
+  {
+   "src": "",
+   "caption": ""
+  }
+ ],
+ "videosHead": {
+  "eyebrow": "Watch",
+  "title": "Reels & talks",
+  "lead": "Highlights from our events, straight from our Instagram."
+ },
+ "videos": [
+  {
+   "url": "",
+   "title": ""
+  },
+  {
+   "url": "",
+   "title": ""
+  },
+  {
+   "url": "",
+   "title": ""
+  }
+ ],
+ "starsHead": {
+  "eyebrow": "Hall of fame",
+  "title": "Our best members",
+  "lead": "The people who went above and beyond. Thank you for everything you give to TEDxMSAUniversity."
+ },
+ "stars": [],
+ "teamHead": {
+  "eyebrow": "The people",
+  "title": "Meet the team",
+  "lead": "TEDxMSAUniversity is organized by a team of volunteers from MSA University. Every role below is led by people who make the event happen."
+ },
+ "contact": {
+  "eyebrow": "Contact",
+  "heading": "Let’s talk",
+  "text": "Want to speak, sponsor, volunteer or join the team? Write to us and we’ll get back to you.",
+  "email": "tedx@msa.edu.eg",
+  "phone": "",
+  "instagram": "https://www.instagram.com/tedxmsauniversity_/",
+  "facebook": "https://www.facebook.com/share/194jyepnv9/?mibextid=wwXIfr",
+  "address": "MSA University – 6th of October Campus\n26 July Mehwar Road intersection with Wahat Road, 6th October City, Egypt"
+ },
+ "footer": {
+  "disclaimer": "This independent TEDx event is operated under license from TED."
+ },
+ "sponsors": []
+}

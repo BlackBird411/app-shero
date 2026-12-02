@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https:">
+  <title>TEDxMSA Control</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="chat.css">
+  <link rel="stylesheet" href="mail.css">
+</head>
+<body>
+  <section id="login" class="login" hidden>
+    <form id="loginForm" autocomplete="off">
+      <div class="brand"><b>TEDx</b>MSA Control</div>
+      <label for="pw">Board password</label>
+      <input id="pw" type="password" required>
+      <label class="check"><input id="remember" type="checkbox" checked> Remember me on this laptop</label>
+      <button class="btn" id="loginBtn" type="submit">Sign in</button>
+      <p class="err" id="loginErr" role="alert"></p>
+    </form>
+  </section>
+
+  <div id="shell" class="shell" hidden>
+    <aside>
+      <div class="brand"><b>TEDx</b>MSA Control</div>
+      <nav id="nav"></nav>
+      <button class="kbar" id="openPalette" type="button"><span>Commands</span><kbd>Ctrl K</kbd></button>
+      <div class="status" id="status"></div>
+    </aside>
+    <main>
+      <header>
+        <h1 id="title"></h1>
+        <div class="actions" id="actions"></div>
+      </header>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <dialog id="palette">
+    <input id="paletteInput" type="text" placeholder="Type a command…" aria-label="Command">
+    <ul id="paletteList" role="listbox"></ul>
+  </dialog>
+
+  <dialog id="detail" aria-label="Registration details"></dialog>
+  <dialog id="confirm" aria-label="Please confirm"></dialog>
+  <dialog id="progress" aria-label="Progress"></dialog>
+  <dialog id="panel" aria-label="Club"></dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="reg-logic.js"></script>
+  <script src="club-logic.js"></script>
+  <script src="site-logic.js"></script>
+  <script src="chat-logic.js"></script>
+  <script src="registrations.js"></script>
+  <script src="club.js"></script>
+  <script src="site.js"></script>
+  <script src="chat.js"></script>
+  <script src="mail.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "name": "tedx-control",
+  "productName": "TEDxMSA Control",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Desktop control panel for the TEDxMSAUniversity website and club",
+  "author": "Mocha",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.tedxmsa.control",
+    "productName": "TEDxMSA Control",
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "TEDxMSA Control"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.6.0",
+    "electron-builder": "26.18.0"
+  }
+}

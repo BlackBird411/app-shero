@@ -1,0 +1,40 @@
+/* Chat & stats page. Loaded after styles.css, so nothing in styles.css had to change. */
+#chatBody .row.between{margin-bottom:12px}
+#chatBody .row.between .hint{flex:1;min-width:260px;margin:0}
+#chatBody h3{font-size:13px;margin:16px 0 6px}
+#chatBody .tiles{margin-bottom:14px}
+#chatBody details.card>summary{cursor:pointer;font-weight:600}
+#chatBody details.card[open]>summary{margin-bottom:8px}
+#chatBody .pill{margin-left:8px}
+#chatBody td .pill{margin-left:0}
+
+table.chans td{vertical-align:top}
+table.chans td.row{display:table-cell;text-align:right;white-space:nowrap;margin:0}
+table.chans td.row .btn{margin-left:6px}
+table.chans tbody tr:hover td{background:var(--soft)}
+
+/* range buttons on the Visits tab */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-right:1px solid var(--line);background:#fff;padding:6px 12px;font:inherit;font-size:13px;color:var(--mut);cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+/* people tab and change log */
+#chatPeople{max-height:calc(100vh - 330px)}
+#chatPeople td.row{text-align:right;white-space:nowrap}
+#chatPeople td.row .btn{margin-left:6px}
+.logs td.nw{white-space:nowrap}
+.logs td.long{white-space:pre-wrap;overflow-wrap:anywhere;min-width:140px;max-width:300px;overflow:visible;text-overflow:clip}
+.logs td{vertical-align:top}
+
+/* channel editor (inside the shared #panel dialog) */
+#panel .rules{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+#panel .rrow{display:grid;grid-template-columns:1.2fr 1.6fr 1fr auto;gap:6px;align-items:center}
+#panel .rrow select{width:100%;min-width:0;padding:7px 9px;border:1px solid var(--line);border-radius:8px;font:13px "Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff}
+#panel .rrow select:disabled{background:var(--soft);color:var(--mut)}
+#panel .rx{border:0;background:none;color:var(--mut);font:inherit;padding:4px 8px;border-radius:6px;cursor:pointer}
+#panel .rx:hover{background:var(--soft);color:var(--red)}
+#panel .rulesHead{font-size:13px;margin:6px 0}
+#panel .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+#panel .fld.wide small{margin-top:2px}
